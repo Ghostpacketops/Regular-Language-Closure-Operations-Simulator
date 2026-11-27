@@ -1,0 +1,871 @@
+[
+    {
+        "id": "9e20ea59c6e54882b494a075a87f2af9",
+        "created_at": "2026-11-19T17:52:18.783216+05:30",
+        "automaton": {
+            "name": "My Automaton 2 - Complete union My Automaton - Converted DFA - Complete",
+            "automaton_type": "DFA",
+            "states": [
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p0",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p0",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0",
+                                "q1"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0",
+                                "q1"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0",
+                                "q1",
+                                "q2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0",
+                                "q2"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "alphabet": [
+                "0",
+                "1"
+            ],
+            "initial_state": {
+                "__automaton_state_type__": "tuple",
+                "items": [
+                    "p0",
+                    {
+                        "__automaton_state_type__": "frozenset",
+                        "items": [
+                            "q0"
+                        ]
+                    }
+                ]
+            },
+            "final_states": [
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0",
+                                "q1"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0",
+                                "q1",
+                                "q2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "__automaton_state_type__": "tuple",
+                    "items": [
+                        "p1",
+                        {
+                            "__automaton_state_type__": "frozenset",
+                            "items": [
+                                "q0",
+                                "q2"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "transitions": [
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p0",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "0",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p0",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q1"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p0",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "1",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p0",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q1"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "0",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p0",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q1"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p0",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q1"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "1",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q2"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "0",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q1"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "1",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q2"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "0",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q1",
+                                        "q2"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q2"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "1",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q2"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q1"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "0",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q1"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q1"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "1",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q2"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q1",
+                                    "q2"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "0",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q1",
+                                        "q2"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "source": {
+                        "__automaton_state_type__": "tuple",
+                        "items": [
+                            "p1",
+                            {
+                                "__automaton_state_type__": "frozenset",
+                                "items": [
+                                    "q0",
+                                    "q1",
+                                    "q2"
+                                ]
+                            }
+                        ]
+                    },
+                    "symbol": "1",
+                    "destinations": [
+                        {
+                            "__automaton_state_type__": "tuple",
+                            "items": [
+                                "p1",
+                                {
+                                    "__automaton_state_type__": "frozenset",
+                                    "items": [
+                                        "q0",
+                                        "q2"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "id": "cb9496ed690645a69eb9a33198400c71",
+        "created_at": "2026-11-19T17:34:00.296587+05:30",
+        "automaton": {
+            "name": "Strings ends with 01 - Complete union Strings ends with 01 - Complete",
+            "automaton_type": "DFA",
+            "states": [
+                [
+                    "q0",
+                    "q0"
+                ],
+                [
+                    "q1",
+                    "q1"
+                ],
+                [
+                    "q2",
+                    "q2"
+                ]
+            ],
+            "alphabet": [
+                "0",
+                "1"
+            ],
+            "initial_state": [
+                "q0",
+                "q0"
+            ],
+            "final_states": [
+                [
+                    "q2",
+                    "q2"
+                ]
+            ],
+            "transitions": [
+                {
+                    "source": [
+                        "q0",
+                        "q0"
+                    ],
+                    "symbol": "0",
+                    "destinations": [
+                        [
+                            "q1",
+                            "q1"
+                        ]
+                    ]
+                },
+                {
+                    "source": [
+                        "q0",
+                        "q0"
+                    ],
+                    "symbol": "1",
+                    "destinations": [
+                        [
+                            "q0",
+                            "q0"
+                        ]
+                    ]
+                },
+                {
+                    "source": [
+                        "q1",
+                        "q1"
+                    ],
+                    "symbol": "0",
+                    "destinations": [
+                        [
+                            "q1",
+                            "q1"
+                        ]
+                    ]
+                },
+                {
+                    "source": [
+                        "q1",
+                        "q1"
+                    ],
+                    "symbol": "1",
+                    "destinations": [
+                        [
+                            "q2",
+                            "q2"
+                        ]
+                    ]
+                },
+                {
+                    "source": [
+                        "q2",
+                        "q2"
+                    ],
+                    "symbol": "0",
+                    "destinations": [
+                        [
+                            "q1",
+                            "q1"
+                        ]
+                    ]
+                },
+                {
+                    "source": [
+                        "q2",
+                        "q2"
+                    ],
+                    "symbol": "1",
+                    "destinations": [
+                        [
+                            "q0",
+                            "q0"
+                        ]
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "id": "328555cedd014280bd175b018b2009f3",
+        "created_at": "2026-11-12T22:01:24.827577+05:30",
+        "automaton": {
+            "name": "Strings ends with 01",
+            "automaton_type": "DFA",
+            "states": [
+                "q0",
+                "q1",
+                "q2"
+            ],
+            "alphabet": [
+                "0",
+                "1"
+            ],
+            "initial_state": "q0",
+            "final_states": [
+                "q2"
+            ],
+            "transitions": [
+                {
+                    "source": "q0",
+                    "symbol": "1",
+                    "destinations": [
+                        "q0"
+                    ]
+                },
+                {
+                    "source": "q0",
+                    "symbol": "0",
+                    "destinations": [
+                        "q1"
+                    ]
+                },
+                {
+                    "source": "q1",
+                    "symbol": "1",
+                    "destinations": [
+                        "q2"
+                    ]
+                },
+                {
+                    "source": "q1",
+                    "symbol": "0",
+                    "destinations": [
+                        "q1"
+                    ]
+                },
+                {
+                    "source": "q2",
+                    "symbol": "1",
+                    "destinations": [
+                        "q0"
+                    ]
+                },
+                {
+                    "source": "q2",
+                    "symbol": "0",
+                    "destinations": [
+                        "q1"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "id": "9e556d87f6114328b08514fabae26839",
+        "created_at": "2026-11-12T17:27:58.628355+05:30",
+        "automaton": {
+            "name": "My Automaton 2",
+            "automaton_type": "DFA",
+            "states": [
+                "p0",
+                "p1"
+            ],
+            "alphabet": [
+                "0",
+                "1"
+            ],
+            "initial_state": "p0",
+            "final_states": [
+                "p1"
+            ],
+            "transitions": [
+                {
+                    "source": "p0",
+                    "symbol": "0",
+                    "destinations": [
+                        "p0"
+                    ]
+                },
+                {
+                    "source": "p0",
+                    "symbol": "1",
+                    "destinations": [
+                        "p1"
+                    ]
+                },
+                {
+                    "source": "p1",
+                    "symbol": "0",
+                    "destinations": [
+                        "p1"
+                    ]
+                },
+                {
+                    "source": "p1",
+                    "symbol": "1",
+                    "destinations": [
+                        "p1"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "id": "53779a0133da46a1b5b02fc309c88f1e",
+        "created_at": "2026-11-12T17:27:25.241168+05:30",
+        "automaton": {
+            "name": "My Automaton 1",
+            "automaton_type": "DFA",
+            "states": [
+                "q0",
+                "q1"
+            ],
+            "alphabet": [
+                "0",
+                "1"
+            ],
+            "initial_state": "q0",
+            "final_states": [
+                "q1"
+            ],
+            "transitions": [
+                {
+                    "source": "q0",
+                    "symbol": "0",
+                    "destinations": [
+                        "q1"
+                    ]
+                },
+                {
+                    "source": "q0",
+                    "symbol": "1",
+                    "destinations": [
+                        "q0"
+                    ]
+                },
+                {
+                    "source": "q1",
+                    "symbol": "0",
+                    "destinations": [
+                        "q1"
+                    ]
+                },
+                {
+                    "source": "q1",
+                    "symbol": "1",
+                    "destinations": [
+                        "q0"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "id": "48984031ae214265b03c8e0ea11bf47f",
+        "created_at": "2026-11-12T12:28:38.001479+05:30",
+        "automaton": {
+            "name": "My Automaton",
+            "automaton_type": "NFA",
+            "states": [
+                "q0",
+                "q1",
+                "q2"
+            ],
+            "alphabet": [
+                "0",
+                "1"
+            ],
+            "initial_state": "q0",
+            "final_states": [
+                "q2"
+            ],
+            "transitions": [
+                {
+                    "source": "q0",
+                    "symbol": "0",
+                    "destinations": [
+                        "q0",
+                        "q1"
+                    ]
+                },
+                {
+                    "source": "q0",
+                    "symbol": "1",
+                    "destinations": [
+                        "q0"
+                    ]
+                },
+                {
+                    "source": "q1",
+                    "symbol": "1",
+                    "destinations": [
+                        "q2"
+                    ]
+                },
+                {
+                    "source": "q2",
+                    "symbol": "0",
+                    "destinations": [
+                        "q2"
+                    ]
+                },
+                {
+                    "source": "q2",
+                    "symbol": "1",
+                    "destinations": [
+                        "q2"
+                    ]
+                }
+            ]
+        }
+    }
+]
